@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>jquery</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+#Box{
+    width: 1000px;
+    height: 1000px;
+    background-color: blue;
+    margin-top: 20px;
+    position: relative;
+}
+body{
+    font-family: arial, sans-serif;
+    padding: 20px;
+}
+    </style>
+</head>
+<body>
+    <h2>method chining example</h2>
+    <button id="chinBtn">start animation </button>
+    <div id="Box"></div>
+    <script>
+        $("#chinBtn").click(function(){
+            $("#Box").slideUp(1000)
+            .slideDown(1000)
+            .animate({ left: "200px"}, 1000)
+            .fadeIn(1000)
+            .fadeOut(1000)
+        });
+    </script>
+</body>
+</html>
